@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f8f3ee" />
+  <meta name="theme-color" content="#f7f1e7" />
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="A little dinner invitation, just for Akansha." />
-  <title>A Little Dinner Date — For Akansha</title>
+  <title>A Table for Two — For Akansha</title>
   <style>
     :root {
       --ink: #352c2b;
@@ -185,26 +186,61 @@
     }
     @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto;} *,*::before,*::after{animation:none!important;transition:none!important;} }
       .dinner-footnote a { color: var(--rose-deep); text-underline-offset: 3px; }
+
+    /* Italian supper-club edition */
+    :root { --ink:#302b24; --muted:#807363; --rose:#a56e56; --rose-deep:#874b3c; --cream:#f7f1e7; --paper:#fffaf0; --stroke:#e8d9c2; }
+    .page { background:radial-gradient(ellipse at 90% 3%,#ead8b9 0,transparent 46%),radial-gradient(ellipse at 0 65%,#e6ded0 0,transparent 35%),var(--cream); }
+    .brand-mark {color:#647453;border-color:#b6b99e;}
+    .eyebrow,.tiny-upper,.section-heading {color:#647453;}
+    .hero h1 em,.letter-top h2 em {color:#874b3c;}
+    .art-area::before {background:#e3ddc3;}
+    .orbit {border-color:#b9ba98;}
+    .primary {background:#354333;}
+    .primary:hover {background:#4b5b41;}
+    .invite-card {border-color:#e4d4b7;}
+    .visual {height:210px;}
+    .evening-menu {position:relative;margin:15px 0 0;padding:31px 28px;background:#f6eedf;border:1px solid #e1cfb0;border-radius:17px;}
+    .menu-eyebrow {display:block;font-size:10px;font-weight:750;text-transform:uppercase;letter-spacing:.19em;color:#788364;margin-bottom:10px;}
+    .evening-menu h3 {font:normal 32px/1.13 Georgia,serif;letter-spacing:-.035em;margin:0 0 23px;}
+    .menu-line {display:grid;grid-template-columns:75px minmax(0,1fr) 22px;align-items:center;gap:14px;padding:18px 0;border-top:1px dashed #d8c7ad;}
+    .course {font:italic 17px Georgia,serif;color:#874b3c;}
+    .menu-line strong,.secret-course strong {display:block;font:normal 21px/1.2 Georgia,serif;}
+    .menu-line small,.secret-course small {display:block;font-size:12px;line-height:1.6;margin-top:6px;color:#807363;}
+    .menu-symbol {font-size:18px;color:#a98b5e;}
+    .secret-course {margin-top:12px;border-radius:13px;border:1px solid #c8c6a8;background:#e9ebda;overflow:hidden;}
+    .secret-course summary {display:flex;justify-content:space-between;align-items:center;gap:15px;padding:19px;cursor:pointer;list-style:none;}
+    .secret-course summary::-webkit-details-marker {display:none;}
+    .secret-course summary:focus-visible {outline:2px solid #65734e;outline-offset:-4px;}
+    .secret-icon {display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border:1px solid #a5ad8b;border-radius:50%;font-size:25px;color:#65734e;transition:transform .3s;}
+    .secret-course[open] .secret-icon {transform:rotate(-15deg) scale(1.1);}
+    .secret-message {text-align:center;margin:0 12px 12px;padding:22px 17px;background:#fffaf0;border-radius:9px;animation:note-in .5s ease both;}
+    .moon {font-size:29px;color:#a98b5e;}
+    .secret-message h4 {font:italic 29px Georgia,serif;color:#874b3c;margin:7px 0 12px;}
+    .secret-message p {color:#685c50;line-height:1.75;max-width:390px;margin:0 auto 14px;font-size:15px;}
+    .secret-fine {font-size:11px;line-height:1.5;color:#807363;}
+    @keyframes note-in {from {opacity:0;transform:translateY(-7px);}to {opacity:1;transform:translateY(0);}}
+    @media(max-width:540px){.visual{height:160px}.evening-menu{padding:22px 16px}.evening-menu h3{font-size:27px}.menu-line{grid-template-columns:58px minmax(0,1fr) 14px;gap:8px}.course{font-size:15px}.menu-line strong,.secret-course strong{font-size:18px}.secret-course summary{padding:14px}.secret-icon{width:34px;height:34px;font-size:20px}.secret-message h4{font-size:25px}}
+    @media(prefers-reduced-motion:reduce){.secret-message{animation:none}}
   </style>
 </head>
 <body>
   <main class="page">
     <div class="shell">
       <header class="top">
-        <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> A LITTLE DINNER DATE</div>
+        <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> A TABLE FOR TWO</div>
         <span class="top-note">DECEMBER 10, 2026 · JUST FOR YOU</span>
       </header>
 
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <div class="eyebrow">A little something for Akansha</div>
+          <div class="eyebrow">An evening, curated for Akansha</div>
           <h1 id="hero-title">A table for two,<br><em>with you.</em></h1>
-          <p class="hero-desc">A little Italian food, a little conversation, and an evening away from the usual. What do you say?</p>
+          <p class="hero-desc">An Italian dinner, a good laugh, and a Thursday worth dressing up for. I have a little menu in mind…</p>
           <button class="primary" id="openBtn" type="button">
-            Open your invitation
+            Unseal your invitation
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
-          <div class="scroll-note">P.S. Yes, I made you a little website. ☺</div>
+          <div class="scroll-note">Some invitations deserve more than a text. ♡</div>
         </div>
         <div class="art-area">
           <div class="orbit" aria-hidden="true"></div>
@@ -212,7 +248,7 @@
           <button class="envelope-button" type="button" id="envelopeBtn" aria-label="Open Akansha’s dinner invitation">
             <span class="envelope">
               <span class="envelope-back"></span>
-              <span class="letter"><span class="tiny">A little note for</span><span class="name">Akansha ♡</span><span class="from">a little Thursday evening plan</span></span>
+              <span class="letter"><span class="tiny">A little note for</span><span class="name">Akansha ♡</span><span class="from">one evening · two people · ♡</span></span>
               <span class="envelope-front"></span><span class="envelope-left"></span><span class="envelope-right"></span><span class="envelope-bottom"></span>
               <span class="seal"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.4 3.15 12.9C-1.2 8.66 5.27.7 10.26 5.7L12 7.44l1.74-1.74c5-5 11.46 2.96 7.11 7.2Z"/></svg></span>
             </span>
@@ -224,10 +260,10 @@
       <section class="reveal" id="invitation" aria-label="Your dinner invitation" hidden>
         <article class="invite-card">
           <div class="letter-top">
-            <div class="tiny-upper">A Little Dinner Date · December 10, 2026</div>
+            <div class="tiny-upper">An evening for two · December 10, 2026</div>
             <div class="heart-divider" aria-hidden="true">♥</div>
-            <h2>Dinner, laughter &amp;<br><em>a little charm.</em></h2>
-            <p class="intro">Akansha, I thought an ordinary Thursday could use a little something special. So here's a small plan: Italian food, good conversation, and you.</p>
+            <h2>Buona serata,<br><em>Akansha.</em></h2>
+            <p class="intro">Italian for “have a lovely evening.” And here’s my little recipe for one: good food, easy conversation, and your company.</p>
           </div>
 
           <div class="visual" role="img" aria-label="Illustrated candlelit dinner table for two">
@@ -244,13 +280,13 @@
 <g stroke="#9f6f63" stroke-width="2" stroke-linecap="round"><path d="M180 151v34m-5-34v11m10-11v11M337 151v34M463 151v34M620 151v34m-5-34v11m10-11v11"/></g>
 </svg></div>
 
-          <p class="section-heading">The little details</p>
+          <p class="section-heading">01 / The dinner date</p>
           <div class="plan-row">
             <div class="date" aria-label="Thursday, December 10"><span class="month">Dec</span><span class="day">10</span><span class="weekday">Thursday</span></div>
             <div>
               <div class="small-kicker">Naperville, Illinois</div>
               <h3>VAI’s Italian <span class="emoji" aria-hidden="true">🍽️</span></h3>
-              <p>A cozy Italian dinner, some good conversation, and hopefully a few laughs. Sounds like a pretty good Thursday to me.</p>
+              <p>A table for two, something delicious, and absolutely no need to be in a hurry.</p>
               <div class="dinner-details" aria-label="Dinner invitation details">
                 <div class="dinner-detail">
                   <div class="detail-label"><span class="detail-icon" aria-hidden="true">🕖</span> The time</div>
@@ -264,14 +300,21 @@
               <p class="dinner-footnote"><a href="https://www.google.com/maps/search/?api=1&amp;query=VAI%27s+Italian+Naperville+Illinois" target="_blank" rel="noopener noreferrer">Get directions ↗</a></p>
             </div>
           </div>
+<section class="evening-menu" aria-labelledby="menuHeading">
+  <div class="menu-eyebrow">02 / The unofficial menu</div>
+  <h3 id="menuHeading">A recipe for a good night.</h3>
+  <div class="menu-line"><span class="course">Primo</span><div><strong>Something delicious</strong><small>Italian food &amp; questionable pasta pronunciation.</small></div><span class="menu-symbol" aria-hidden="true">✦</span></div>
+  <div class="menu-line"><span class="course">Secondo</span><div><strong>Good company</strong><small>Unfiltered stories, spontaneous laughs, and no checking the clock.</small></div><span class="menu-symbol" aria-hidden="true">✧</span></div>
+  <details class="secret-course"><summary><span><span class="menu-eyebrow">03 / Off the menu</span><strong>A little after-dinner surprise</strong><small>Tap to discover the optional special.</small></span><span class="secret-icon" aria-hidden="true">♡</span></summary><div class="secret-message"><span class="moon" aria-hidden="true">☾</span><h4>The cozy edition.</h4><p>Maybe a little more time together, somewhere warm… and a little less space between us, if we’re both feeling it. ♡</p><span class="secret-fine">Entirely optional. The evening is ours to figure out.</span></div></details>
+</section>
 <div class="closer">
-            <p class="line">I'll bring the conversation.<br>You bring that smile. 😉</p>
-            <p class="fine">No big agenda. Just a nice evening, good food, and a chance to get to know you better.</p>
+            <p class="line">Good food. Better company.<br>Let’s see where the evening takes us.</p>
+            <p class="fine">No script, no expectations. Just a little time for us to get to know each other.</p>
             <button class="primary" id="replyBtn" type="button">Sounds like a date <span aria-hidden="true">♡</span></button>
             <div class="small-note">This just prepares a message you can share — nothing is automatically sent.</div>
           </div>
         </article>
-        <div class="bottom">A little effort never hurt anyone. <span>— Nithin ♡</span></div>
+        <div class="bottom">Made with a little thought and a lot of curiosity. <span>— Nithin ♡</span></div>
       </section>
     </div>
   </main>
